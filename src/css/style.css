@@ -1,3 +1,5 @@
-@import url(core.css);
-@import url(blocks/header.css);
-@import url(blocks/footer.css);
+@import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap");
+
+@import url("core.css");
+@import url("blocks/header.css");
+@import url("blocks/footer.css");

@@ -1,3 +1,8 @@
+:root {
+    --font-display: "Unbounded", "Inter", Arial, sans-serif;
+    --font-text: "Inter", Arial, sans-serif;
+}
+
 *{
     margin: 0;
     padding: 0;
@@ -10,7 +15,7 @@ body{
     margin: 0;
     background: #0A0A0A;
     color: #FFFFFF;
-    font-family: Arial, sans-serif;
+    font-family: var(--font-text);
 }
 
 .visually-hidden{
@@ -23,4 +28,13 @@ body{
     white-space: nowrap;
     clip-path: inset(100%);
     overflow: hidden;
+}
+
+.main__title,
+.header__link,
+.main__button,
+.home-concerts__title,
+.home-concert__city,
+.home-concert__button {
+    font-family: var(--font-display);
 }

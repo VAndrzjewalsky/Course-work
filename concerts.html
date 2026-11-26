@@ -3,7 +3,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Bloodraze | Official site & shop</title>
+        <title>Концерты | Bloodraze</title>
         <link rel="stylesheet" href="src/css/style.css">
         <link rel="stylesheet" href="src/css/concerts.css">
         <link rel="icon" type="image/png" href="src/img/icons/favicon/favicon.png">
@@ -19,9 +19,7 @@
                 <a href="shop.html" class="header__link">Мерч</a>
                 <a href="concerts.html" class="header__link">Концерты</a>
                 <div class="header__dropdown">
-                    <a href="music.html" class="header__link">
-                        Музыка
-                    </a>
+                    <a href="music.html" class="header__link">Музыка</a>
                     <div class="header__dropdown-menu">
                         <a href="music.html#popular">Популярное</a>
                         <a href="music.html#albums">Альбомы</a>
@@ -41,7 +39,6 @@
                         <img src="src/img/icons/flags/russia.svg" alt="">
                         <span>RU</span>
                     </button>
-
                     <div class="header__language-menu">
                         <button type="button" data-lang="ru">
                             <img src="src/img/icons/flags/russia.svg" alt="">
@@ -58,5 +55,50 @@
                 </div>
             </div>
         </header>
+        <main>
+            <section class="main" aria-labelledby="concerts-title">
+                <h2 class="visually-hidden">Блок с нарезками концертов</h2>
+                <video class="main__video" src="src/video/concert.MOV" autoplay muted loop playsinline></video>
+                <h1 class="main__title" id="concerts-title">Приобретай билеты уже сейчас!</h1>
+                <a href="#concerts-list" class="main__button">Купить билеты</a>
+            </section>
+            <div class="main-logo">
+                <img src="src/img/bloodraze_logo.png" alt="Bloodraze">
+            </div>
+            <section class="concerts-list" id="concerts-list" aria-labelledby="concerts-list-title">
+                <h2 class="concerts-list__title" id="concerts-list-title">Список концертов</h2>
+                <ul class="concerts-list__items" id="concerts-items"></ul>
+                <p class="concerts-list__empty" id="concerts-empty" hidden>Ближайших концертов пока нет.</p>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="footer__mail">
+                <a href="mailto:info@bloodraze.ru">info@bloodraze.ru</a>
+            </div>
+            <div class="footer__center">
+                <a href="index.html">
+                    <img class="footer__logo" src="src/img/bloodraze_logo.png" alt="Bloodraze — главная">
+                </a>
+                <div class="footer__socials" aria-label="Социальные сети и музыкальные площадки">
+                    <a href="https://vk.com/" aria-label="Bloodraze во ВКонтакте"><img src="src/img/icons/vk.svg" alt=""></a>
+                    <a href="https://t.me/" aria-label="Bloodraze в Telegram"><img src="src/img/icons/telegram.svg" alt=""></a>
+                    <a href="https://www.youtube.com/" aria-label="Bloodraze на YouTube"><img src="src/img/icons/youtube.svg" alt=""></a>
+                    <a href="https://www.spotify.com/" aria-label="Bloodraze в Spotify"><img src="src/img/icons/spotify.svg" alt=""></a>
+                    <a href="https://www.soundcloud.com/" aria-label="Bloodraze в SoundCloud"><img src="src/img/icons/soundcloud.svg" alt=""></a>
+                    <a href="https://x.com/" aria-label="Bloodraze в X"><img src="src/img/icons/x.svg" alt=""></a>
+                    <a href="https://www.twitch.tv/" aria-label="Bloodraze на Twitch"><img src="src/img/icons/twitch.svg" alt=""></a>
+                    <a href="https://www.tiktok.com/" aria-label="Bloodraze в TikTok"><img src="src/img/icons/tiktok.svg" alt=""></a>
+                    <a href="https://www.facebook.com/" aria-label="Bloodraze в Facebook"><img src="src/img/icons/facebook.svg" alt=""></a>
+                    <a href="https://discord.com/" aria-label="Discord Bloodraze"><img src="src/img/icons/discord.svg" alt=""></a>
+                    <a href="https://music.apple.com/" aria-label="Bloodraze в Apple Music"><img src="src/img/icons/apple-music.svg" alt=""></a>
+                </div>
+            </div>
+            <div class="footer__info">
+                <a href="policy.html">Политика конфиденциальности</a>
+                <small>© Bloodraze, 2026</small>
+            </div>
+        </footer>
+        <script src="src/js/concerts-data.js"></script>
+        <script src="src/js/concerts-tickets.js"></script>
     </body>
 </html>
