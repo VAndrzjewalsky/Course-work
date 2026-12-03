@@ -1,0 +1,132 @@
+.shop-grid{
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 50px 20px 100px;
+}
+
+
+.shop-grid__list{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 50px 30px;
+    list-style: none;
+}
+
+
+.product{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+
+.product__image img{
+    display: block;
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    transform: translateY(var(--shift-y, 0));
+    filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.6));
+    transition: transform 0.3s;
+}
+
+
+.product:hover .product__image img{
+    transform: translateY(var(--shift-y, 0)) scale(1.05);
+}
+
+.product:hover .product__image img{
+    transform: scale(1.06);
+}
+
+
+.product__name{
+    margin-bottom: 6px;
+    color: #FFFFFF;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+
+.product__price{
+    margin-bottom: 14px;
+    color: #B5121B;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+
+.product__buy{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+
+.product__button{
+    padding: 12px 30px;
+    border: 2px solid #B5121B;
+    background: transparent;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+
+.product__button:hover{
+    background: #B5121B;
+}
+
+
+.product__note{
+    height: 20px;
+    margin-top: 8px;
+    color: #FFFFFF;
+    font-size: 13px;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.25s, transform 0.25s;
+}
+
+
+.product__note--visible{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+@media (max-width: 600px){
+    .shop-grid{
+        padding-top: 30px;
+    }
+
+
+    .shop-grid__list{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 12px;
+    }
+
+
+    .product__name{
+        font-size: 14px;
+    }
+
+
+    .product__price{
+        font-size: 16px;
+    }
+
+
+    .product__button{
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+}

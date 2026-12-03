@@ -3,3 +3,5 @@
 @import url("core.css");
 @import url("blocks/header.css");
 @import url("blocks/footer.css");
+
+@import url("blocks/cart.css");

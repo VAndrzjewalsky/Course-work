@@ -7,6 +7,7 @@ const concerts = [
     venue: "Клуб «Опера»",
     address: "Лиговский пр., 50",
     price: "от 1 500 ₽",
+    priceValue: 1500,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/single/song4.PNG"
@@ -19,6 +20,7 @@ const concerts = [
     venue: "Клуб «16 тонн»",
     address: "ул. 1905 года, 6",
     price: "от 1 800 ₽",
+    priceValue: 1800,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/albums/album2.PNG"
@@ -31,6 +33,7 @@ const concerts = [
     venue: "Тепло",
     address: "ул. Родионова, 165",
     price: "от 1 200 ₽",
+    priceValue: 1200,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/albums/album3.png"
@@ -43,6 +46,7 @@ const concerts = [
     venue: "Смена",
     address: "ул. Баумана, 44",
     price: "от 1 300 ₽",
+    priceValue: 1300,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/albums/album4.PNG"
@@ -55,6 +59,7 @@ const concerts = [
     venue: "Tele-Club",
     address: "ул. Тургенева, 4",
     price: "от 1 500 ₽",
+    priceValue: 1500,
     status: "soldout",
     ticketUrl: "#",
     image: "src/img/albums/album5.PNG"
@@ -67,6 +72,7 @@ const concerts = [
     venue: "Подземка",
     address: "ул. Ленина, 12",
     price: "от 1 400 ₽",
+    priceValue: 1400,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/albums/album6.PNG"
@@ -79,6 +85,7 @@ const concerts = [
     venue: "Место встречи",
     address: "ул. Красная, 35",
     price: "от 1 200 ₽",
+    priceValue: 1200,
     status: "announced",
     ticketUrl: "#",
     image: "src/img/single/song1.PNG"
@@ -91,6 +98,7 @@ const concerts = [
     venue: "Подземка",
     address: "пр. Ворошиловский, 62",
     price: "от 1 300 ₽",
+    priceValue: 1300,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/single/song2.PNG"
@@ -103,6 +111,7 @@ const concerts = [
     venue: "Молодёжный центр",
     address: "пр. Революции, 58",
     price: "от 1 100 ₽",
+    priceValue: 1100,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/single/song3.PNG"
@@ -114,7 +123,8 @@ const concerts = [
     city: "Минск",
     venue: "Re:public",
     address: "пр. Победителей, 65",
-    price: "от 40 BYN",
+    price: "от 3 500 ₽",
+    priceValue: 3500,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/albums/album5.PNG"
@@ -126,7 +136,8 @@ const concerts = [
     city: "Алматы",
     venue: "Astana Music Hall",
     address: "ул. Кабанбай батыра, 53",
-    price: "от 6 000 ₸",
+    price: "от 4 500 ₽",
+    priceValue: 4500,
     status: "announced",
     ticketUrl: "#",
     image: "src/img/albums/album1.PNG"
@@ -138,7 +149,8 @@ const concerts = [
     city: "Тбилиси",
     venue: "Bassiani",
     address: "ул. Костава, 1",
-    price: "от 80 GEL",
+    price: "от 5 500 ₽",
+    priceValue: 5500,
     status: "tickets",
     ticketUrl: "#",
     image: "src/img/albums/album2.PNG"

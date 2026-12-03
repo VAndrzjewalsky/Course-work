@@ -20,7 +20,7 @@ if (concertsItems) {
         if (c.status === "announced") {
             return `<span class="concert-row__status concert-row__status--announced">Скоро в продаже</span>`;
         }
-        return `<a class="concert-row__button" href="${c.ticketUrl}">Купить билет</a>`;
+        return `<button class="concert-row__button" type="button" data-ticket="${c.id}">Купить билет</button>`;
     };
 
     if (upcoming.length === 0) {

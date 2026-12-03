@@ -138,7 +138,11 @@
 
 .concert-row__button{
     border: 2px solid #B5121B;
+    background: transparent;
     color: #FFFFFF;
+    font-family: inherit;
+    cursor: pointer;
+    appearance: none;
     transition: background-color 0.2s;
 }
 

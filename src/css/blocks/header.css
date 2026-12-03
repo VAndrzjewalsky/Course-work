@@ -142,6 +142,32 @@
         saturate(5000%) hue-rotate(345deg);
 }
 
+.header__icon--cart{
+    position: relative;
+}
+
+.header__cart-count{
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background: #B5121B;
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: center;
+    pointer-events: none;
+}
+
+
+.header__cart-count[hidden]{
+    display: none;
+}
+
 .header__language{
     position: relative;
     flex-shrink: 0;

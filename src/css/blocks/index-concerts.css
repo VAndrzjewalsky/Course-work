@@ -109,10 +109,13 @@
 
 .home-concert__button{
     border: 1px solid #B5121B;
+    background: transparent;
     color: #FFFFFF;
+    font-family: inherit;
+    cursor: pointer;
+    appearance: none;
     transition: background-color 0.2s;
 }
-
 
 .home-concert__button:hover{
     background: #B5121B;
