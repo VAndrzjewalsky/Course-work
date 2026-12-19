@@ -4,7 +4,6 @@
     padding: 0 20px 60px;
 }
 
-
 .home-concerts__head{
     display: flex;
     align-items: baseline;
@@ -15,7 +14,6 @@
     border-bottom: 1px solid #B5121B;
 }
 
-
 .home-concerts__title{
     margin: 0;
     color: #FFFFFF;
@@ -23,7 +21,6 @@
     text-transform: uppercase;
     letter-spacing: 0.06em;
 }
-
 
 .home-concerts__link{
     color: #B5121B;
@@ -35,11 +32,9 @@
     transition: color 0.2s;
 }
 
-
 .home-concerts__link:hover{
     color: #FFFFFF;
 }
-
 
 .home-concerts__list{
     display: grid;
@@ -48,7 +43,6 @@
     padding: 0;
     list-style: none;
 }
-
 
 .home-concert{
     display: grid;
@@ -61,13 +55,11 @@
     font-size: 14px;
 }
 
-
 .home-concert__date{
     color: #FFFFFF;
     font-weight: 700;
     text-transform: uppercase;
 }
-
 
 .home-concert__info{
     min-width: 0;
@@ -75,7 +67,6 @@
     text-overflow: ellipsis;
     white-space: nowrap;
 }
-
 
 .home-concert__city{
     display: inline;
@@ -85,14 +76,12 @@
     text-transform: uppercase;
 }
 
-
 .home-concert__venue{
     display: inline;
     margin: 0 0 0 8px;
     color: #8A8A8A;
     font-size: 13px;
 }
-
 
 .home-concert__button,
 .home-concert__status{
@@ -105,7 +94,6 @@
     letter-spacing: 0.05em;
     white-space: nowrap;
 }
-
 
 .home-concert__button{
     border: 1px solid #B5121B;
@@ -132,7 +120,6 @@
     color: #B5121B;
     border: 1px solid #B5121B;
 }
-
 
 @media (max-width: 600px){
     .home-concert{

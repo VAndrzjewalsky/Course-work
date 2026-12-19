@@ -301,3 +301,44 @@
         font-size: 14px;
     }
 }
+
+@media (max-width: 450px){
+    .header{
+        min-height: auto;
+        gap: 10px;
+        padding: 12px 14px;
+    }
+
+    .header__logo img{
+        width: 78px;
+    }
+
+    .header__actions{
+        gap: 8px;
+    }
+
+    .header__icon{
+        width: 32px;
+        height: 32px;
+    }
+
+    .header__icon img{
+        width: 21px;
+        height: 21px;
+    }
+
+    .header__language-button{
+        padding: 7px 9px;
+        font-size: 12px;
+        gap: 5px;
+    }
+
+    .header__nav{
+        gap: 14px;
+    }
+
+    .header__link{
+        padding: 6px 0;
+        font-size: 13px;
+    }
+}

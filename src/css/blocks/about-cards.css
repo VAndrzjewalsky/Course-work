@@ -7,7 +7,6 @@
     padding: 60px 20px 100px;
 }
 
-
 .about-card{
     display: flex;
     flex-direction: column;
@@ -21,12 +20,10 @@
     cursor: pointer;
 }
 
-
 .about-card:hover{
     border-color: #B5121B;
     transform: translateY(-4px);
 }
-
 
 .about-card__image{
     position: relative;
@@ -35,7 +32,6 @@
     overflow: hidden;
 }
 
-
 .about-card__image::after{
     content: "";
     position: absolute;
@@ -43,7 +39,6 @@
     background: linear-gradient(to bottom, rgba(17, 17, 17, 0) 55%, #111111 100%);
     pointer-events: none;
 }
-
 
 .about-card__image img{
     display: block;
@@ -55,7 +50,6 @@
     transition: transform 0.4s, filter 0.3s;
 }
 
-
 .about-card:hover .about-card__image img{
     transform: scale(1.04);
     filter: grayscale(0.1) brightness(0.95);
@@ -65,7 +59,6 @@
     color: #B5121B;
 }
 
-
 .about-card__body{
     display: flex;
     flex: 1;
@@ -74,7 +67,6 @@
     padding: 8px 28px 30px;
 }
 
-
 .about-card__title{
     color: #FFFFFF;
     font-size: 26px;
@@ -82,20 +74,17 @@
     letter-spacing: 0.04em;
 }
 
-
 .about-card__text{
     color: #B5B5B5;
     font-size: 16px;
     line-height: 1.6;
 }
 
-
 @media (max-width: 800px){
     .about-cards{
         grid-template-columns: 1fr;
         padding: 30px 20px 70px;
     }
-
 
     .about-card__title{
         font-size: 22px;

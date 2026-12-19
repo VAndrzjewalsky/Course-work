@@ -1,4 +1,8 @@
 const CART_KEY = "bloodraze-cart";
+const CART_ORDERS_KEY = "bloodraze-orders";
+const CART_AUTH_KEY = "bloodraze-auth";
+const CART_PROFILE_KEY = "bloodraze-profile";
+const CART_NEED_ADDRESS_KEY = "bloodraze-need-address";
 const MAX_GOODS = 99;
 const MAX_TICKETS = 10;
 const priceFmt = new Intl.NumberFormat("ru-RU");
@@ -71,6 +75,7 @@ function getCartItems() {
                 };
             }
 
+
             if (typeof goods === "undefined") return null;
             const g = goods.find((item) => item.id === Number(key));
             if (!g) return null;
@@ -136,7 +141,7 @@ function createCartDrawer() {
                 <span>Итого</span>
                 <strong class="cart__sum">0 ₽</strong>
             </div>
-            <a href="account.html" class="cart__checkout">Оформить заказ</a>
+            <a href="account.html#orders" class="cart__checkout" data-checkout>Оформить заказ</a>
         </div>
     `;
 
@@ -213,7 +218,83 @@ function closeCart() {
     if (lastFocused) lastFocused.focus();
 }
 
+function getSavedOrders() {
+    try {
+        const saved = JSON.parse(localStorage.getItem(CART_ORDERS_KEY));
+        return Array.isArray(saved) ? saved : [];
+    } catch {
+        return [];
+    }
+}
+
+function nextOrderId(orders) {
+    const numbers = orders
+        .map((order) => Number(String(order.id).replace("BR-", "")))
+        .filter(Number.isFinite);
+    const last = numbers.length ? Math.max(...numbers) : 1042;
+    return `BR-${last + 1}`;
+}
+
+function getSavedProfile() {
+    try {
+        return JSON.parse(localStorage.getItem(CART_PROFILE_KEY)) || {};
+    } catch {
+        return {};
+    }
+}
+
+function checkout() {
+    const items = getCartItems();
+    if (!items.length) return;
+
+    if (localStorage.getItem(CART_AUTH_KEY) !== "1") {
+        window.location.assign("account.html");
+        return;
+    }
+
+    const profile = getSavedProfile();
+
+    if (!profile.address) {
+        sessionStorage.setItem(CART_NEED_ADDRESS_KEY, "1");
+        window.location.assign("account.html#account");
+        if (window.location.pathname.endsWith("account.html")) {
+            window.location.reload();
+        }
+        return;
+    }
+
+    const orders = getSavedOrders();
+
+    orders.push({
+        id: nextOrderId(orders),
+        date: new Date().toLocaleDateString("sv-SE"),
+        status: "new",
+        address: profile.address,
+        items: items.map((item) => ({
+            title: item.meta ? `${item.name} (${item.meta})` : item.name,
+            qty: item.qty,
+            price: item.price
+        })),
+        total: getCartTotal()
+    });
+
+    localStorage.setItem(CART_ORDERS_KEY, JSON.stringify(orders));
+    saveCart({});
+
+    window.location.assign("account.html#orders");
+    if (window.location.pathname.endsWith("account.html")) {
+        window.location.reload();
+    }
+}
+
 document.addEventListener("click", (event) => {
+    const checkoutButton = event.target.closest("[data-checkout]");
+    if (checkoutButton) {
+        event.preventDefault();
+        checkout();
+        return;
+    }
+
     const button = event.target.closest("[data-ticket]");
     if (!button) return;
 

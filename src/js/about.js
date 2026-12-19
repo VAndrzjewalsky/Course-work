@@ -15,7 +15,6 @@ function showAboutView() {
 window.addEventListener("hashchange", showAboutView);
 showAboutView();
 
-
 const historyTimeline = document.querySelector("#history-timeline");
 
 historyTimeline.innerHTML = aboutMembers.map((m) => `
@@ -42,7 +41,6 @@ const stepObserver = new IntersectionObserver((entries) => {
 }, { threshold: 0.25 });
 
 document.querySelectorAll(".history-step").forEach((step) => stepObserver.observe(step));
-
 
 const membersTrack = document.querySelector("#members-track");
 const prevButton = document.querySelector(".carousel__button--prev");

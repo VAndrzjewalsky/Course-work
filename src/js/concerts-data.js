@@ -1,7 +1,7 @@
 const concerts = [
   {
     id: 1,
-    date: "2026-12-05",
+    date: "2036-12-05",
     time: "19:00",
     city: "Санкт-Петербург",
     venue: "Клуб «Опера»",
@@ -14,7 +14,7 @@ const concerts = [
   },
   {
     id: 2,
-    date: "2026-12-12",
+    date: "2036-12-12",
     time: "20:00",
     city: "Москва",
     venue: "Клуб «16 тонн»",
@@ -27,7 +27,7 @@ const concerts = [
   },
   {
     id: 3,
-    date: "2026-12-19",
+    date: "2036-12-19",
     time: "19:30",
     city: "Нижний Новгород",
     venue: "Тепло",
@@ -40,7 +40,7 @@ const concerts = [
   },
   {
     id: 4,
-    date: "2027-01-10",
+    date: "2037-01-10",
     time: "20:00",
     city: "Казань",
     venue: "Смена",
@@ -53,7 +53,7 @@ const concerts = [
   },
   {
     id: 5,
-    date: "2027-01-17",
+    date: "2037-01-17",
     time: "19:00",
     city: "Екатеринбург",
     venue: "Tele-Club",
@@ -66,7 +66,7 @@ const concerts = [
   },
   {
     id: 6,
-    date: "2027-01-24",
+    date: "2037-01-24",
     time: "20:00",
     city: "Новосибирск",
     venue: "Подземка",
@@ -79,7 +79,7 @@ const concerts = [
   },
   {
     id: 7,
-    date: "2027-02-07",
+    date: "2037-02-07",
     time: "19:00",
     city: "Краснодар",
     venue: "Место встречи",
@@ -92,7 +92,7 @@ const concerts = [
   },
   {
     id: 8,
-    date: "2027-02-14",
+    date: "2037-02-14",
     time: "20:00",
     city: "Ростов-на-Дону",
     venue: "Подземка",
@@ -105,7 +105,7 @@ const concerts = [
   },
   {
     id: 9,
-    date: "2027-02-21",
+    date: "2037-02-21",
     time: "19:30",
     city: "Воронеж",
     venue: "Молодёжный центр",
@@ -118,7 +118,7 @@ const concerts = [
   },
   {
     id: 10,
-    date: "2027-03-06",
+    date: "2037-03-06",
     time: "20:00",
     city: "Минск",
     venue: "Re:public",
@@ -131,7 +131,7 @@ const concerts = [
   },
   {
     id: 11,
-    date: "2027-03-13",
+    date: "2037-03-13",
     time: "19:00",
     city: "Алматы",
     venue: "Astana Music Hall",
@@ -144,7 +144,7 @@ const concerts = [
   },
   {
     id: 12,
-    date: "2027-03-27",
+    date: "2037-03-27",
     time: "20:00",
     city: "Тбилиси",
     venue: "Bassiani",

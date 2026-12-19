@@ -1,0 +1,390 @@
+.account-guest{
+    display: none;
+    max-width: 480px;
+    margin: 100px auto;
+    padding: 50px 30px;
+    text-align: center;
+    background: #111111;
+    border: 1px solid #2A2A2A;
+    border-bottom: 3px solid #B5121B;
+}
+
+
+.account-guest.is-visible{
+    display: block;
+}
+
+
+.account-guest__title{
+    margin: 0 0 12px;
+    color: #FFFFFF;
+    font-size: 28px;
+    text-transform: uppercase;
+}
+
+
+.account-guest__text{
+    margin: 0 0 28px;
+    color: #B5B5B5;
+    font-size: 16px;
+}
+
+
+.account-button{
+    padding: 12px 32px;
+    border: 1px solid #B5121B;
+    background: transparent;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    cursor: pointer;
+    appearance: none;
+    transition: background-color 0.2s;
+}
+
+
+.account-button:hover{
+    background: #B5121B;
+}
+
+
+.account{
+    display: none;
+    grid-template-columns: 240px 1fr;
+    max-width: 1200px;
+    margin: 50px auto 100px;
+    background: #0D0D0D;
+    border: 1px solid #2A2A2A;
+}
+
+
+.account.is-visible{
+    display: grid;
+}
+
+
+.account__sidebar{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px 0;
+    border-right: 1px solid #2A2A2A;
+}
+
+
+.account__menu{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.account__menu-link{
+    padding: 16px 24px;
+    border-left: 3px solid transparent;
+    color: #B5B5B5;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+
+.account__menu-link:hover{
+    color: #FFFFFF;
+    background: #151515;
+}
+
+
+.account__menu-link.is-active{
+    border-left-color: #B5121B;
+    color: #FFFFFF;
+    background: #151515;
+}
+
+
+.account__logout{
+    margin: 24px 24px 0;
+    padding: 8px 0;
+    border: none;
+    background: transparent;
+    color: #8A8A8A;
+    font-family: inherit;
+    font-size: 13px;
+    text-align: left;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+
+.account__logout:hover{
+    color: #B5121B;
+}
+
+
+.account__content{
+    padding: 24px;
+    min-width: 0;
+}
+
+
+.account__tab{
+    display: none;
+    gap: 24px;
+}
+
+
+.account__tab.is-active{
+    display: grid;
+}
+
+
+.account-box{
+    padding: 24px;
+    background: #111111;
+    border: 1px solid #2A2A2A;
+}
+
+
+.account-box__title{
+    margin: 0 0 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #B5121B;
+    color: #FFFFFF;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+
+.account-empty{
+    margin: 0;
+    color: #8A8A8A;
+    font-size: 15px;
+}
+
+
+.order{
+    padding: 16px 0;
+    border-bottom: 1px solid #222222;
+}
+
+
+.order:last-child{
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+
+.order:first-child{
+    padding-top: 0;
+}
+
+
+.order__head{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+
+.order__id{
+    margin: 0 0 4px;
+    color: #FFFFFF;
+    font-size: 16px;
+}
+
+.order__address{
+    margin: 0 0 8px;
+    color: #8A8A8A;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+.order__date{
+    margin: 0;
+    color: #8A8A8A;
+    font-size: 13px;
+}
+
+
+.order__status{
+    padding: 5px 12px;
+    border: 1px solid currentColor;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    white-space: nowrap;
+}
+
+
+.order__status--new,
+.order__status--processing{
+    color: #E0B040;
+}
+
+
+.order__status--shipped{
+    color: #4A9BE0;
+}
+
+
+.order__status--delivered{
+    color: #4CAF68;
+}
+
+
+.order__status--cancelled{
+    color: #8A8A8A;
+}
+
+
+.order__items{
+    margin: 12px 0;
+    padding: 0;
+    list-style: none;
+    color: #CFCFCF;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+.order__total{
+    margin: 0;
+    color: #B5B5B5;
+    font-size: 14px;
+}
+
+
+.order__total strong{
+    color: #FFFFFF;
+}
+
+
+.profile{
+    display: grid;
+    gap: 20px;
+    max-width: 560px;
+}
+
+
+.profile__field{
+    display: grid;
+    gap: 8px;
+}
+
+
+.profile__label{
+    color: #B5B5B5;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+
+
+.profile__input{
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #333333;
+    background: #0D0D0D;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 15px;
+    box-sizing: border-box;
+    transition: border-color 0.2s;
+}
+
+
+.profile__input:focus{
+    outline: none;
+    border-color: #B5121B;
+}
+
+
+.profile__input--area{
+    resize: none;
+    overflow-y: auto;
+}
+
+
+.profile__message{
+    min-height: 20px;
+    margin: 0;
+    font-size: 14px;
+}
+
+
+.profile__message--ok{
+    color: #4CAF68;
+}
+
+
+.profile__message--error{
+    color: #E05555;
+}
+
+
+.profile .account-button{
+    justify-self: start;
+}
+
+
+@media (max-width: 800px){
+    .account{
+        grid-template-columns: 1fr;
+        margin: 24px 12px 70px;
+    }
+
+
+    .account__sidebar{
+        flex-direction: row;
+        align-items: center;
+        padding: 0;
+        border-right: none;
+        border-bottom: 1px solid #2A2A2A;
+    }
+
+
+    .account__menu{
+        flex-direction: row;
+        flex: 1;
+    }
+
+
+    .account__menu-link{
+        flex: 1;
+        padding: 14px 10px;
+        border-left: none;
+        border-bottom: 3px solid transparent;
+        font-size: 13px;
+        text-align: center;
+    }
+
+
+    .account__menu-link.is-active{
+        border-bottom-color: #B5121B;
+    }
+
+
+    .account__logout{
+        margin: 0 12px;
+    }
+
+
+    .account__content{
+        padding: 14px;
+    }
+
+
+    .account-box{
+        padding: 16px;
+    }
+}

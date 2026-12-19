@@ -2,14 +2,12 @@
     display: none !important;
 }
 
-
 .about-view{
     display: none;
     max-width: 1100px;
     margin: 0 auto;
     padding: 40px 20px 100px;
 }
-
 
 .about-back{
     display: inline-block;
@@ -25,11 +23,9 @@
     transition: background-color 0.2s;
 }
 
-
 .about-back:hover{
     background: #B5121B;
 }
-
 
 .about-view__title{
     margin: 0 0 16px;
@@ -39,7 +35,6 @@
     letter-spacing: 0.04em;
 }
 
-
 .about-view__intro{
     max-width: 700px;
     margin: 0 0 60px;
@@ -48,13 +43,11 @@
     line-height: 1.7;
 }
 
-
 .history{
     position: relative;
     display: grid;
     gap: 90px;
 }
-
 
 .history::before{
     content: "";
@@ -67,7 +60,6 @@
     transform: translateX(-50%);
 }
 
-
 .history-step{
     position: relative;
     display: grid;
@@ -79,12 +71,10 @@
     transition: opacity 0.7s, transform 0.7s;
 }
 
-
 .history-step.is-visible{
     opacity: 1;
     transform: none;
 }
-
 
 .history-step::after{
     content: "";
@@ -99,11 +89,9 @@
     transform: translate(-50%, -50%);
 }
 
-
 .history-step:nth-child(even) .history-step__photo{
     order: 2;
 }
-
 
 .history-step__photo{
     aspect-ratio: 4 / 5;
@@ -112,7 +100,6 @@
     overflow: hidden;
 }
 
-
 .history-step__photo img{
     display: block;
     width: 100%;
@@ -120,7 +107,6 @@
     object-fit: cover;
     filter: grayscale(0.3);
 }
-
 
 .history-step__year{
     display: block;
@@ -131,14 +117,12 @@
     line-height: 1;
 }
 
-
 .history-step__name{
     margin: 0 0 6px;
     color: #FFFFFF;
     font-size: 24px;
     text-transform: uppercase;
 }
-
 
 .history-step__role{
     margin: 0 0 16px;
@@ -148,7 +132,6 @@
     letter-spacing: 0.08em;
 }
 
-
 .history-step__story{
     margin: 0;
     color: #CFCFCF;
@@ -156,12 +139,10 @@
     line-height: 1.7;
 }
 
-
 .carousel{
     position: relative;
     padding: 20px 0 30px;
 }
-
 
 .carousel__track{
     position: relative;
@@ -169,7 +150,6 @@
     overflow: hidden;
     touch-action: pan-y;
 }
-
 
 .member-card{
     position: absolute;
@@ -189,12 +169,10 @@
     user-select: none;
 }
 
-
 .member-card.is-active{
     border-color: #B5121B;
     cursor: default;
 }
-
 
 .member-card[style*="--abs: 3"],
 .member-card[style*="--abs: 4"],
@@ -202,7 +180,6 @@
     opacity: 0;
     pointer-events: none;
 }
-
 
 .member-card__photo{
     display: block;
@@ -213,11 +190,9 @@
     pointer-events: none;
 }
 
-
 .member-card__info{
     padding: 18px 20px 22px;
 }
-
 
 .member-card__name{
     margin: 0 0 6px;
@@ -227,7 +202,6 @@
     text-transform: uppercase;
 }
 
-
 .member-card__role{
     margin: 0;
     color: #B5121B;
@@ -236,7 +210,6 @@
     text-transform: uppercase;
     letter-spacing: 0.06em;
 }
-
 
 .carousel__button{
     position: absolute;
@@ -255,48 +228,39 @@
     transition: background-color 0.2s, opacity 0.2s;
 }
 
-
 .carousel__button:hover{
     background: #B5121B;
 }
-
 
 .carousel__button:disabled{
     opacity: 0.3;
     cursor: default;
 }
 
-
 .carousel__button:disabled:hover{
     background: #000000;
 }
-
 
 .carousel__button--prev{
     left: 10px;
 }
 
-
 .carousel__button--next{
     right: 10px;
 }
-
 
 @media (max-width: 800px){
     .about-view__title{
         font-size: 26px;
     }
 
-
     .history::before{
         left: 12px;
     }
 
-
     .history{
         gap: 60px;
     }
-
 
     .history-step{
         grid-template-columns: 1fr;
@@ -304,22 +268,18 @@
         padding-left: 36px;
     }
 
-
     .history-step::after{
         left: 12px;
         top: 20px;
     }
 
-
     .history-step:nth-child(even) .history-step__photo{
         order: 0;
     }
 
-
     .carousel__track{
         height: 480px;
     }
-
 
     .member-card{
         width: 240px;
